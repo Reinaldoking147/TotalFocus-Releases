@@ -18,6 +18,20 @@ macOS 26 or later · Universal (Apple Silicon + Intel)
 
 </div>
 
+## Screenshots
+
+<img width="720" alt="TotalFocus control panel" src="assets/totalfocus-popover.gif" />
+
+*The control panel, up close.*
+
+<img width="720" alt="Focus follows your active window" src="assets/01-focus-follows.png" />
+
+*Focus follows your active window.*
+
+<img width="720" alt="Everything else fades away" src="assets/02-everything-fades.png" />
+
+*Everything else fades away.*
+
 ## Modes
 
 - **Ambient** — a gentle gradient falloff around the active window.
@@ -30,11 +44,9 @@ crossfades smoothly for exactly the transition time you set. No
 pulse, no flicker, no dry jump — the same consistent transition
 every time.
 
-<img width="720" alt="TotalFocus on macOS" src="https://github.com/user-attachments/assets/190101c3-adbd-4329-ac41-f14cbe08e976" />
-*Ambient: the background stays present, just calmer.*
 
-<img width="720" alt="TotalFocus on macOS" src="https://github.com/user-attachments/assets/f50fe585-df71-4804-850b-d0bea7d12077" />
-*Deep: full-screen immersion around the active window.*
+
+
 
 ## Window Borders
 
@@ -51,8 +63,7 @@ small Calculator and a large editor window feel the same.
 Blur and film grain always end together along the same border —
 no grain without blur, no hard edge anywhere.
 
-<img width="720" alt="TotalFocus on macOS" src="https://github.com/user-attachments/assets/0062c4f3-f566-4ce4-b0af-ce9c2f33fee2" />
-*Window Borders: proportional, soft, and unmarked.*
+
 
 ## Make it yours
 
@@ -67,8 +78,7 @@ no grain without blur, no hard edge anywhere.
 - Global shortcuts, peek, shake to toggle, and multi-monitor
   support.
 
-<img width="420" alt="TotalFocus on macOS" src="https://github.com/user-attachments/assets/fa4ee03d-1276-4704-84fd-8d2505c53f2a" />
-*Everything lives one click away in the menu bar.*
+
 
 ## Built-in Pomodoro
 
@@ -77,8 +87,7 @@ and round settings, and an **After session** choice: continue in
 **Ambient**, continue in **Deep**, or **Pause**. Sessions run by
 the clock, so sleep never freezes your timer.
 
-<img width="420" alt="TotalFocus on macOS" src="https://github.com/user-attachments/assets/d0b1a35e-10dd-4dbb-b3f1-d96d08db49cb" />
-*Focus visually, and in time, in the same app.*
+
 
 ## At home on macOS
 
