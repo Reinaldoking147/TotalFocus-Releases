@@ -12,7 +12,7 @@ click another window and the focus follows.
 **[Try free for 7 days](https://dalbuquerque.gumroad.com/l/totalfocus)** · no card required
 **US$12.97 one-time** · no subscription
 
-macOS 14 Sonoma or later · Universal (Apple Silicon + Intel)
+macOS 26 or later · Universal (Apple Silicon + Intel)
 
 <img width="720" alt="TotalFocus demo" src="assets/totalfocus-demo.gif" />
 
@@ -108,7 +108,7 @@ fluid, even in Deep mode.
 
 ## Requirements
 
-- macOS 14 Sonoma or later
+- macOS 26 or later
 - Apple Silicon or Intel (Universal build)
 
 ## FAQ
@@ -138,7 +138,7 @@ If you like it, the full version is a one-time US$12.97 payment,
 with no subscription.
 
 **Which Macs are supported?**
-Any Mac running macOS 14 Sonoma or later, Apple Silicon or Intel.
+Any Mac running macOS 26 or later, Apple Silicon or Intel.
 
 ---
 
