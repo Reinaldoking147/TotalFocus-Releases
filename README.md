@@ -14,10 +14,7 @@ click another window and the focus follows.
 
 macOS 14 Sonoma or later · Universal (Apple Silicon + Intel)
 
-<!-- VIDEO: short real demo (15–20s) goes here — window switching,
-     Ambient/Deep and Window Borders. Use a real recording, never a
-     simulation. On GitHub, drag the .mp4/.mov into the editor to get
-     a user-attachments URL, or commit a small GIF. -->
+<img width="720" alt="TotalFocus demo" src="assets/totalfocus-demo.gif" />
 
 </div>
 
